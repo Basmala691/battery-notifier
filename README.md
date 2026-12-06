@@ -14,7 +14,7 @@ when your battery is low, critical, or fully charged.
 - Python 3.8+
 
 ## Installation
-git clone https://github.com/USERNAME/battery-notifier.git
+git clone https://github.com/Basmala691/battery-notifier.git
 cd battery-notifier
 pip install -r requirements.txt
 
